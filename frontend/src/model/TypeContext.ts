@@ -1,0 +1,25 @@
+import type { TaskModel } from "./TaskModel";
+
+export interface AppContextType {
+    listAllTask: TaskModel[],
+    list_Task: () => Promise<void>,
+    deleteTask: (id: number) => Promise<void>,
+    startEditingTitle: (task: any) => void,
+    editingTaskTitleId: number | null,
+    editingTitle: string,
+    setEditingTitle: React.Dispatch<React.SetStateAction<string>>,
+    saveUpdateTitle: (id: number) => Promise<void>,
+    startEditingSubtitle: (task: any) => void,
+    editingSubtitleId: number | null,
+    editingSubtitle: string,
+    setEditingSubtitle: React.Dispatch<React.SetStateAction<string>>,
+    saveUpdateSubtitle: (id: number) => Promise<void>,
+    startEditing: (task: any) => void,
+    editingTaskId: number | null,
+    editingDescription: string,
+    setEditingDescription: React.Dispatch<React.SetStateAction<string>>,
+    saveUpdateDescription: (id: number) => Promise<void>,
+    setEditingTaskTitleId: React.Dispatch<React.SetStateAction<number | null>>,
+    setEditingSubtitleId: React.Dispatch<React.SetStateAction<number | null>>,
+    setEditingTaskId: React.Dispatch<React.SetStateAction<number | null>>,
+}
